@@ -59,7 +59,7 @@ del contenido.
 
 ## Licencia
 
-Código: [MIT / elegir]. Datos: [CC BY 4.0 / elegir].
+Código: MIT (ver archivo LICENSE). Datos: no incluidos
 
 ## Cita
 
