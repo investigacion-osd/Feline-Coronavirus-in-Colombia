@@ -1,0 +1,10 @@
+# Datos de pacientes: NO subir sin autorización
+data/Sec_PIF.xlsx
+*.xlsx
+resultados/
+ORF/
+fasta/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
