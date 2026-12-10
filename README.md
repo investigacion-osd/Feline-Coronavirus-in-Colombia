@@ -63,4 +63,4 @@ Código: MIT (ver archivo LICENSE). Datos: no incluidos
 
 ## Cita
 
-[DOI de Zenodo cuando esté disponible]
+Giraldo Martínez, L. A. (2026). Scripts de análisis de polimorfismos y filogenia concatenada de coronavirus felino (FCoV) en Colombia (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25072143
